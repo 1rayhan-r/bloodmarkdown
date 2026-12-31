@@ -1,0 +1,5 @@
+Package {
+    name: "bloodmarkdown"
+    version: "0.1.0"
+    entry: "bloodmarkdown.main"
+}
